@@ -4,62 +4,66 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>d'Alba Creator Coaching Program</title>
-<meta name="description" content="You're invited to be our Creator Coach. d'Alba Creator Coaching Program, January 18 – February 12, 2027.">
+<meta name="description" content="You're invited to become our Official Creator Coach. d'Alba Creator Coaching Program, Jan 18 – Feb 12 2027.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box}
-html,body{margin:0;background:#000}
-body{min-height:100vh;color:#e8c48f;font-family:'Cormorant Garamond',Georgia,serif;display:flex;flex-direction:column;align-items:center;padding:48px 16px 64px;overflow-x:hidden}
-.logo img{width:clamp(180px,28vw,320px);height:auto;display:block}
-main{width:100%;display:flex;flex-direction:column;align-items:center;gap:40px;margin-top:24px}
-.stage{position:relative;width:min(100%,820px);aspect-ratio:892/906}
-.body{position:absolute;left:0;right:0;bottom:0;height:62.5%}
-.back{position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,#c9a983,#d8bc98)}
-.flap{position:absolute;left:0;top:0;width:100%;height:60%;transform-origin:50% 0;clip-path:polygon(0 0,100% 0,50% 100%);background:url(images/paper.png) 0 0/33.6% auto repeat}
-.flap svg{position:absolute;inset:0;width:100%;height:100%}
-.card{position:absolute;z-index:3;left:5.6%;top:3%;width:88.7%;height:90.3%;display:block}
-.pocket{position:absolute;inset:0;z-index:4;clip-path:polygon(0 0,50% 56.1%,100% 0,100% 100%,0 100%);background:url(images/pocket.png) 0 0/100% 100% no-repeat}
-.seal{position:absolute;z-index:6;left:50.4%;top:57.9%;width:22.8%;height:auto;transform:translate(-50%,-50%)}
-.hit{position:absolute;z-index:7;left:5.6%;right:5.7%;top:-34%;height:90%;background:transparent;border:0;padding:0;cursor:pointer}
-.hit:focus-visible{outline:2px solid #e8c48f;outline-offset:4px}
-.tag{display:flex;flex-direction:column;align-items:center;gap:18px;text-align:center}
+html{background:#ffffff;overflow-x:clip}
+body{margin:0;min-height:100vh;background:radial-gradient(ellipse 70% 45% at 50% 0%,rgba(255,243,218,.95),rgba(255,255,255,0) 70%),radial-gradient(ellipse 120% 95% at 50% 45%,#ffffff 50%,#f2eee7 100%);color:#2b2118;font-family:'Cormorant Garamond',Georgia,serif;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:clamp(20px,4vh,48px) 16px clamp(24px,5vh,64px);overflow-x:clip}
+.logo img{width:clamp(150px,min(24vw,20vh),280px);height:auto;display:block}
+main{width:100%;overflow-x:clip;display:flex;flex-direction:column;align-items:center;gap:clamp(20px,3.5vh,36px);margin-top:clamp(24px,min(7vw,6vh),88px)}
+.stage{position:relative;width:max(260px,min(100%,760px,calc((100vh - 380px) * 0.775)));aspect-ratio:1725/2224}
+.glow{position:absolute;left:-32%;right:-32%;top:12%;bottom:-22%;z-index:0;pointer-events:none;background:radial-gradient(ellipse 50% 48% at 50% 56%,rgba(226,176,92,.7) 0%,rgba(234,194,124,.48) 45%,rgba(244,220,170,.18) 64%,rgba(255,255,255,0) 80%);animation:glowIn 1.6s ease-out 1.6s both,glowPulse 5s ease-in-out 3.2s infinite alternate}
+@keyframes glowIn{from{opacity:0}to{opacity:1}}
+@keyframes glowPulse{from{opacity:1;transform:scale(1)}to{opacity:.65;transform:scale(1.06)}}
+.env{position:absolute;left:0;right:0;bottom:0;height:54.05%;filter:drop-shadow(0 26px 34px rgba(0,0,0,.24))}
+.bodybg{position:absolute;inset:0;background:url(images/body.jpg) 0 0/100% 100% no-repeat}
+.back{z-index:1}
+.pocket{z-index:4;clip-path:polygon(0 -3.4%,50% 51.8%,100% -3.4%,100% 100%,0 100%)}
+.flap{position:absolute;left:0;top:0;width:100%;height:68.8%;transform-origin:50% 0;background:url(images/flap_closed.png) 0 0/100% 100% no-repeat}
+.cardclip{position:absolute;inset:0;z-index:3;clip-path:inset(-300% -50% 0 -50%)}
+.card{position:absolute;left:6%;top:2%;width:88%;height:auto;display:block;box-shadow:0 -6px 18px rgba(0,0,0,.3)}
+.hit{position:absolute;z-index:7;left:6%;width:88%;top:-85%;height:120%;background:transparent;border:0;padding:0;cursor:pointer}
+.hit:focus-visible{outline:2px solid #a8834c;outline-offset:4px}
+.seal{position:absolute;z-index:6;left:49.8%;top:52.5%;width:24.6%;height:auto;transform:translate(-50%,-50%)}
+.tag{display:flex;flex-direction:column;align-items:center;gap:16px;text-align:center}
 .tag .line{margin:0;font-size:clamp(22px,3.2vw,36px);font-weight:500;letter-spacing:.02em}
-.tag .hint{margin:-6px 0 0;font-size:16px;letter-spacing:.08em;color:#c7a473}
+.tag .hint{margin:-6px 0 0;font-size:16px;letter-spacing:.08em;color:#6e5a40}
 .rule{display:flex;align-items:center;gap:14px}
 .rule span{width:clamp(80px,16vw,180px);height:1px}
-.rule span:first-child{background:linear-gradient(90deg,transparent,#c9a063)}
-.rule span:last-child{background:linear-gradient(90deg,#c9a063,transparent)}
-.ov{position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.9);display:grid;place-items:center;padding:20px}
+.rule span:first-child{background:linear-gradient(90deg,transparent,#a8834c)}
+.rule span:last-child{background:linear-gradient(90deg,#a8834c,transparent)}
+.ov{position:fixed;inset:0;z-index:50;background:rgba(16,12,8,.9);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:64px 16px 24px}
 .ov[hidden]{display:none}
-.ov .backdrop{position:absolute;inset:0;background:transparent;border:0;padding:0;cursor:pointer}
-.ov .details{position:relative;display:block;width:auto;height:auto;max-height:calc(100vh - 40px);max-width:min(92vw,760px);box-shadow:0 20px 60px rgba(0,0,0,.6);pointer-events:none}
-.ov .x{position:absolute;top:16px;right:16px;width:44px;height:44px;border-radius:22px;border:1px solid rgba(232,196,143,.5);background:rgba(0,0,0,.4);display:grid;place-items:center;cursor:pointer;padding:0}
-.ov .x:hover{background:rgba(232,196,143,.18)}
-.ov .x svg{width:20px;height:20px}
+.ov .backdrop{position:fixed;inset:0;background:transparent;border:0;padding:0;cursor:pointer}
+.sheet{position:relative;display:grid;place-items:center;padding:0;border:0;background:transparent;cursor:pointer}
+.sheet img{grid-area:1/1;display:block;width:auto;height:auto;max-width:min(92vw,720px);max-height:calc(100vh - 140px);box-shadow:0 20px 60px rgba(0,0,0,.6)}
+.ov .hint2{position:relative;margin:0;font-size:15px;letter-spacing:.08em;color:#e8c48f;pointer-events:none}
+.x{position:fixed;top:16px;right:16px;z-index:2;width:44px;height:44px;border-radius:22px;border:1px solid rgba(232,196,143,.5);background:rgba(0,0,0,.5);display:grid;place-items:center;cursor:pointer;padding:0}
+.x:hover{background:rgba(232,196,143,.18)}
+.x svg{width:20px;height:20px}
 
 /* opening animation: defaults are the final state */
 .stage{animation:rise .9s ease-out both}
-.flap{transform:perspective(1400px) rotateX(180deg);z-index:2;animation:flap 1s cubic-bezier(.55,0,.35,1) 1.2s both}
-.card{transform:translateY(-40.6%);animation:cardUp 1.2s cubic-bezier(.2,.75,.25,1) 2.05s both}
+.flap{transform:perspective(1600px) rotateX(180deg);z-index:2;animation:flap 1s cubic-bezier(.55,0,.35,1) 1.2s both}
+.card{transform:translateY(-60.5%);animation:cardUp 1.3s cubic-bezier(.2,.75,.25,1) 2.05s both}
 .logo{animation:logoIn 1.2s ease-out 3s both}
 .tag{animation:fadeUp 1s ease-out 3.6s both}
-.card.turn{animation:cardTurn .35s ease-in both}
-.card.back-in{animation:cardBack .4s ease-out .3s both}
-.ov.in{animation:fade .35s ease-out .15s both}
-.ov.out{animation:fadeOut .3s ease-in .2s both}
-.ov.in .details{animation:turnIn .55s cubic-bezier(.2,.7,.3,1) .3s both}
-.ov.out .details{animation:turnOut .3s ease-in both}
+.ov.in{animation:fade .3s ease-out both}.ov.out{animation:fadeOut .3s ease-in both}
+.ov.in .sheet{animation:zoomIn .45s cubic-bezier(.2,.7,.3,1) both}
+.fOut1{animation:turnOut .35s ease-in .5s both}.bIn1{animation:turnIn .45s ease-out .85s both}
+.fOut{animation:turnOut .35s ease-in both}.bIn{animation:turnIn .45s ease-out .35s both}
+.fIn{animation:turnIn .45s ease-out .35s both}.bOut{animation:turnOut .35s ease-in both}
 @keyframes rise{from{opacity:0;transform:translateY(28px) scale(.97)}to{opacity:1;transform:none}}
-@keyframes flap{0%{transform:perspective(1400px) rotateX(0deg);z-index:5;filter:brightness(1)}50%{z-index:5;filter:brightness(.78)}51%{z-index:2}100%{transform:perspective(1400px) rotateX(180deg);z-index:2;filter:brightness(.96)}}
-@keyframes cardUp{from{transform:translateY(0)}to{transform:translateY(-40.6%)}}
+@keyframes flap{0%{transform:perspective(1600px) rotateX(0deg);z-index:5;filter:brightness(1)}50%{z-index:5;filter:brightness(.7)}51%{z-index:2}100%{transform:perspective(1600px) rotateX(180deg);z-index:2;filter:brightness(1)}}
+@keyframes cardUp{from{transform:translateY(0)}to{transform:translateY(-60.5%)}}
+@keyframes zoomIn{from{opacity:0;transform:scale(.88)}to{opacity:1;transform:none}}
 @keyframes logoIn{from{opacity:0;transform:translateY(-18px);filter:blur(6px)}to{opacity:1;transform:none;filter:none}}
 @keyframes fadeUp{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
-@keyframes cardTurn{from{transform:translateY(-40.6%) perspective(1600px) rotateY(0)}to{transform:translateY(-40.6%) perspective(1600px) rotateY(90deg)}}
-@keyframes cardBack{from{transform:translateY(-40.6%) perspective(1600px) rotateY(-90deg)}to{transform:translateY(-40.6%) perspective(1600px) rotateY(0)}}
-@keyframes turnIn{from{transform:perspective(1800px) rotateY(-90deg) scale(.8)}to{transform:none}}
-@keyframes turnOut{from{transform:none}to{transform:perspective(1800px) rotateY(90deg) scale(.8)}}
+@keyframes turnIn{from{transform:perspective(1800px) rotateY(-90deg)}to{transform:perspective(1800px) rotateY(0)}}
+@keyframes turnOut{from{transform:perspective(1800px) rotateY(0)}to{transform:perspective(1800px) rotateY(90deg)}}
 @keyframes fade{from{opacity:0}to{opacity:1}}
 @keyframes fadeOut{from{opacity:1}to{opacity:0}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
@@ -67,37 +71,40 @@ main{width:100%;display:flex;flex-direction:column;align-items:center;gap:40px;m
 </head>
 <body>
 <header class="logo">
-  <img src="images/logo.png" alt="d'Alba piedmont">
+  <img src="images/logo_dark.png" alt="d'Alba piedmont">
 </header>
 
 <main>
   <div class="stage">
-    <div class="body">
-      <div class="back"></div>
-      <div class="flap">
-        <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><polyline points="0,0 50,100 100,0" fill="none" stroke="#c49a5c" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>
-      </div>
-      <img class="card" id="card" src="images/card.png" alt="You're invited to be our Creator Coach. Creator Coaching Program">
-      <div class="pocket"></div>
-      <button type="button" class="hit" id="openBtn" aria-label="Open the invitation details"></button>
+    <div class="glow" aria-hidden="true"></div>
+    <div class="env">
+      <div class="bodybg back"></div>
+      <div class="flap"></div>
+      <div class="cardclip"><img class="card" src="images/front.png" alt="d'Alba Creator Coach invitation"></div>
+      <button type="button" class="hit" id="openBtn" aria-label="Open the invitation and flip it"></button>
+      <div class="bodybg pocket"></div>
       <img class="seal" src="images/seal.png" alt="d'Alba wax seal">
     </div>
   </div>
 
   <div class="tag">
     <p class="line">Lead your crew. Win the title.</p>
-    <p class="hint">Tap the invitation to see the details</p>
+    <p class="hint">Tap the invitation to flip it</p>
     <div class="rule" aria-hidden="true">
       <span></span>
-      <svg viewBox="0 0 20 20" width="18" height="18"><path d="M10 0 C11 7 13 9 20 10 C13 11 11 13 10 20 C9 13 7 11 0 10 C7 9 9 7 10 0Z" fill="#e8c48f"/></svg>
+      <svg viewBox="0 0 20 20" width="18" height="18"><path d="M10 0 C11 7 13 9 20 10 C13 11 11 13 10 20 C9 13 7 11 0 10 C7 9 9 7 10 0Z" fill="#a8834c"/></svg>
       <span></span>
     </div>
   </div>
 </main>
 
-<div class="ov" id="ov" role="dialog" aria-modal="true" aria-label="Creator Coaching Program details" hidden>
-  <button type="button" class="backdrop" aria-label="Close the details"></button>
-  <img class="details" src="images/details.jpg" alt="d'Alba Creator Coaching Program, January 18 to February 12, 2027. Your rewards: reward 1, $1,000 coaching fee; reward 2, gain $100 when your crew reaches $500; reward 3, 25% CM + 10% Shop Ads CM with Ad Boost. The challenge: lead your own crew as our Official Coach with First Spray Serum, Pro 2x, Tone-up Sunscreen and Grinding Cream; highest crew GMV takes the title. Your role: one session a week and feedback on your crew's videos. You will earn Official 2027 d'Alba TikTok Shop Coach and Certificate.">
+<div class="ov" id="ov" role="dialog" aria-modal="true" aria-label="Creator Coaching Program invitation" hidden>
+  <button type="button" class="backdrop" aria-label="Close"></button>
+  <button type="button" class="sheet" id="sheet" aria-label="Flip the invitation">
+    <img id="fimg" src="images/front.png" alt="Front: As one of our most valued creators, you're invited to become our Official Creator Coach. Challenge: coach your crew as d'Alba Official AF Coach; highest crew GMV takes the title. Period: Jan 18 to Feb 12 2027. Products: First Spray Serum 2X, First Spray Serum, UV Essence Tone-up sunscreen and Intensive Volufiline Grinding Cream.">
+    <img id="bimg" src="images/back.png" alt="Back: Creator Coaching Program. Coach role: one coaching session a week; feedback on your crew's videos. Exclusive rewards: reward 1, $1,000 coaching fee; reward 2, 10% commission of your entire crew's GMV; reward 3, $500 bonus when all crew make sales; reward 4, 2027 Official Coach title and certificate; reward 5, 2027 d'Alba Coaching Awards invitation.">
+  </button>
+  <p class="hint2">Tap the card to flip</p>
   <button type="button" class="x" aria-label="Close">
     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="#e8c48f" stroke-width="1.8" stroke-linecap="round" fill="none"/></svg>
   </button>
@@ -105,43 +112,48 @@ main{width:100%;display:flex;flex-direction:column;align-items:center;gap:40px;m
 
 <script>
 {
-  const card = document.getElementById('card');
   const ov = document.getElementById('ov');
   const openBtn = document.getElementById('openBtn');
-  let phase = 'closed', timer;
+  const fimg = document.getElementById('fimg');
+  const bimg = document.getElementById('bimg');
+  let phase = 'closed', side = 'back', first = true, timer;
 
+  function paint() {
+    fimg.className = side === 'front' ? 'fIn' : (first ? 'fOut1' : 'fOut');
+    bimg.className = side === 'front' ? 'bOut' : (first ? 'bIn1' : 'bIn');
+  }
   function open() {
     if (phase !== 'closed') return;
-    phase = 'open';
+    phase = 'open'; side = 'back'; first = true;
     clearTimeout(timer);
-    card.classList.remove('back-in');
-    card.classList.add('turn');
-    ov.classList.remove('out');
-    ov.classList.add('in');
+    paint();
+    ov.classList.remove('out'); ov.classList.add('in');
     ov.hidden = false;
+    document.body.style.overflow = 'hidden';
     ov.querySelector('.x').focus({ preventScroll: true });
+  }
+  function flip() {
+    if (phase !== 'open') return;
+    side = side === 'back' ? 'front' : 'back'; first = false;
+    paint();
   }
   function close() {
     if (phase !== 'open') return;
     phase = 'closing';
-    ov.classList.remove('in');
-    ov.classList.add('out');
-    card.classList.remove('turn');
-    card.classList.add('back-in');
+    ov.classList.remove('in'); ov.classList.add('out');
     timer = setTimeout(() => {
-      ov.hidden = true;
-      ov.classList.remove('out');
+      ov.hidden = true; ov.classList.remove('out');
+      document.body.style.overflow = '';
       phase = 'closed';
       openBtn.focus({ preventScroll: true });
-    }, 600);
+    }, 320);
   }
   openBtn.addEventListener('click', open);
+  document.getElementById('sheet').addEventListener('click', flip);
   ov.querySelector('.backdrop').addEventListener('click', close);
   ov.querySelector('.x').addEventListener('click', close);
   document.addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
-
-  // preload the details image so the flip is instant
-  const pre = new Image(); pre.src = 'images/details.jpg';
+  ['images/back.png'].forEach(src => { const i = new Image(); i.src = src; });
 }
 </script>
 </body>

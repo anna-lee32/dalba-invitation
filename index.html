@@ -19,10 +19,10 @@ main{width:100%;overflow-x:clip;display:flex;flex-direction:column;align-items:c
 @keyframes glowIn{from{opacity:0}to{opacity:1}}
 @keyframes glowPulse{from{opacity:1;transform:scale(1)}to{opacity:.65;transform:scale(1.06)}}
 .env{position:absolute;left:0;right:0;bottom:0;height:54.05%;filter:drop-shadow(0 26px 34px rgba(0,0,0,.24))}
-.bodybg{position:absolute;inset:0;background:url(images/body.jpg) 0 0/100% 100% no-repeat}
+.bodybg{position:absolute;inset:0;background:url(body.jpg) 0 0/100% 100% no-repeat}
 .back{z-index:1}
 .pocket{z-index:4;clip-path:polygon(0 -3.4%,50% 51.8%,100% -3.4%,100% 100%,0 100%)}
-.flap{position:absolute;left:0;top:0;width:100%;height:68.8%;transform-origin:50% 0;background:url(images/flap_closed.png) 0 0/100% 100% no-repeat}
+.flap{position:absolute;left:0;top:0;width:100%;height:68.8%;transform-origin:50% 0;background:url(flap_closed.png) 0 0/100% 100% no-repeat}
 .cardclip{position:absolute;inset:0;z-index:3;clip-path:inset(-300% -50% 0 -50%)}
 .card{position:absolute;left:6%;top:2%;width:88%;height:auto;display:block;box-shadow:0 -6px 18px rgba(0,0,0,.3)}
 .hit{position:absolute;z-index:7;left:6%;width:88%;top:-85%;height:120%;background:transparent;border:0;padding:0;cursor:pointer}
@@ -71,7 +71,7 @@ main{width:100%;overflow-x:clip;display:flex;flex-direction:column;align-items:c
 </head>
 <body>
 <header class="logo">
-  <img src="images/logo_dark.png" alt="d'Alba piedmont">
+  <img src="logo_dark.png" alt="d'Alba piedmont">
 </header>
 
 <main>
@@ -80,10 +80,10 @@ main{width:100%;overflow-x:clip;display:flex;flex-direction:column;align-items:c
     <div class="env">
       <div class="bodybg back"></div>
       <div class="flap"></div>
-      <div class="cardclip"><img class="card" src="images/front.png" alt="d'Alba Creator Coach invitation"></div>
+      <div class="cardclip"><img class="card" src="front.png" alt="d'Alba Creator Coach invitation"></div>
       <button type="button" class="hit" id="openBtn" aria-label="Open the invitation and flip it"></button>
       <div class="bodybg pocket"></div>
-      <img class="seal" src="images/seal.png" alt="d'Alba wax seal">
+      <img class="seal" src="seal.png" alt="d'Alba wax seal">
     </div>
   </div>
 
@@ -101,8 +101,8 @@ main{width:100%;overflow-x:clip;display:flex;flex-direction:column;align-items:c
 <div class="ov" id="ov" role="dialog" aria-modal="true" aria-label="Creator Coaching Program invitation" hidden>
   <button type="button" class="backdrop" aria-label="Close"></button>
   <button type="button" class="sheet" id="sheet" aria-label="Flip the invitation">
-    <img id="fimg" src="images/front.png" alt="Front: As one of our most valued creators, you're invited to become our Official Creator Coach. Challenge: coach your crew as d'Alba Official AF Coach; highest crew GMV takes the title. Period: Jan 18 to Feb 12 2027. Products: First Spray Serum 2X, First Spray Serum, UV Essence Tone-up sunscreen and Intensive Volufiline Grinding Cream.">
-    <img id="bimg" src="images/back.png" alt="Back: Creator Coaching Program. Coach role: one coaching session a week; feedback on your crew's videos. Exclusive rewards: reward 1, $1,000 coaching fee; reward 2, 10% commission of your entire crew's GMV; reward 3, $500 bonus when all crew make sales; reward 4, 2027 Official Coach title and certificate; reward 5, 2027 d'Alba Coaching Awards invitation.">
+    <img id="fimg" src="front.png" alt="Front: As one of our most valued creators, you're invited to become our Official Creator Coach. Challenge: coach your crew as d'Alba Official AF Coach; highest crew GMV takes the title. Period: Jan 18 to Feb 12 2027. Products: First Spray Serum 2X, First Spray Serum, UV Essence Tone-up sunscreen and Intensive Volufiline Grinding Cream.">
+    <img id="bimg" src="back.png" alt="Back: Creator Coaching Program. Coach role: one coaching session a week; feedback on your crew's videos. Exclusive rewards: reward 1, $1,000 coaching fee; reward 2, 10% commission of your entire crew's GMV; reward 3, $500 bonus when all crew make sales; reward 4, 2027 Official Coach title and certificate; reward 5, 2027 d'Alba Coaching Awards invitation.">
   </button>
   <p class="hint2">Tap the card to flip</p>
   <button type="button" class="x" aria-label="Close">
@@ -153,7 +153,7 @@ main{width:100%;overflow-x:clip;display:flex;flex-direction:column;align-items:c
   ov.querySelector('.backdrop').addEventListener('click', close);
   ov.querySelector('.x').addEventListener('click', close);
   document.addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
-  ['images/back.png'].forEach(src => { const i = new Image(); i.src = src; });
+  ['back.png'].forEach(src => { const i = new Image(); i.src = src; });
 }
 </script>
 </body>
